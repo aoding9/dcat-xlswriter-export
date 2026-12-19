@@ -2,7 +2,7 @@
 
 dcat扩展：xlswriter导出
 
-**运行环境：** PHP **>=8.1（含 8.5）**，Laravel **^10–^13**，需 `ext-xlswriter`。
+**运行环境：** PHP **^8.5**，Laravel **^10–^13**，需 `ext-xlswriter`。
 
 之前用了laravel-excel做数据导出，很耗内存速度也慢，数据量大的时候内存占用容易达到php上限，或者响应超时，换成xlswriter这个扩展来做。
 
